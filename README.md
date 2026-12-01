@@ -1,5 +1,7 @@
 # Default repositories
 
+[English](README.md) · [Deutsch](README.de.md)
+
 This is where HACS gets its default repositories from to show in the "store".
 
 If you want to publish your repositories as default in HACS have a look here:
